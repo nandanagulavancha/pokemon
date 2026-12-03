@@ -1,0 +1,8 @@
+node_modules
+dist
+scripts/.cache
+.env
+*.pem
+*.key
+*.log
+.DS_Store

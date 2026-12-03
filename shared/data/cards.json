@@ -1,0 +1,5216 @@
+[
+ {
+  "id": 1,
+  "name": "Bulbasaur",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 45,
+  "attack": 49,
+  "defense": 49,
+  "spAttack": 65,
+  "spDefense": 65,
+  "speed": 45,
+  "ability": "overgrow",
+  "abilities": [
+   "overgrow"
+  ],
+  "moves": [
+   {
+    "id": "petal-dance",
+    "name": "Petal Dance",
+    "type": "grass",
+    "category": "special",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "venoshock",
+    "name": "Venoshock",
+    "type": "poison",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Venusaur",
+  "types": [
+   "grass",
+   "poison"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 80,
+  "attack": 82,
+  "defense": 83,
+  "spAttack": 100,
+  "spDefense": 100,
+  "speed": 80,
+  "ability": "overgrow",
+  "abilities": [
+   "overgrow"
+  ],
+  "moves": [
+   {
+    "id": "petal-dance",
+    "name": "Petal Dance",
+    "type": "grass",
+    "category": "special",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "venoshock",
+    "name": "Venoshock",
+    "type": "poison",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Charmander",
+  "types": [
+   "fire"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 39,
+  "attack": 52,
+  "defense": 43,
+  "spAttack": 60,
+  "spDefense": 50,
+  "speed": 65,
+  "ability": "blaze",
+  "abilities": [
+   "blaze"
+  ],
+  "moves": [
+   {
+    "id": "fire-pledge",
+    "name": "Fire Pledge",
+    "type": "fire",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "flame-burst",
+    "name": "Flame Burst",
+    "type": "fire",
+    "category": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Charizard",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 78,
+  "attack": 84,
+  "defense": 78,
+  "spAttack": 109,
+  "spDefense": 85,
+  "speed": 100,
+  "ability": "blaze",
+  "abilities": [
+   "blaze"
+  ],
+  "moves": [
+   {
+    "id": "fire-pledge",
+    "name": "Fire Pledge",
+    "type": "fire",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "air-slash",
+    "name": "Air Slash",
+    "type": "flying",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Squirtle",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 44,
+  "attack": 48,
+  "defense": 65,
+  "spAttack": 50,
+  "spDefense": 64,
+  "speed": 43,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aqua-jet",
+    "name": "Aqua Jet",
+    "type": "water",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Blastoise",
+  "types": [
+   "water"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 79,
+  "attack": 83,
+  "defense": 100,
+  "spAttack": 85,
+  "spDefense": 105,
+  "speed": 78,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aqua-jet",
+    "name": "Aqua Jet",
+    "type": "water",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Pikachu",
+  "types": [
+   "electric"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 35,
+  "attack": 55,
+  "defense": 40,
+  "spAttack": 50,
+  "spDefense": 50,
+  "speed": 90,
+  "ability": "static",
+  "abilities": [
+   "static"
+  ],
+  "moves": [
+   {
+    "id": "wild-charge",
+    "name": "Wild Charge",
+    "type": "electric",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 25
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Raichu",
+  "types": [
+   "electric"
+  ],
+  "rarity": "rare",
+  "basePrice": 7,
+  "hp": 60,
+  "attack": 90,
+  "defense": 55,
+  "spAttack": 90,
+  "spDefense": 80,
+  "speed": 110,
+  "ability": "static",
+  "abilities": [
+   "static"
+  ],
+  "moves": [
+   {
+    "id": "wild-charge",
+    "name": "Wild Charge",
+    "type": "electric",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 25
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Jigglypuff",
+  "types": [
+   "normal",
+   "fairy"
+  ],
+  "rarity": "common",
+  "basePrice": 2,
+  "hp": 115,
+  "attack": 45,
+  "defense": 20,
+  "spAttack": 45,
+  "spDefense": 25,
+  "speed": 20,
+  "ability": "cute-charm",
+  "abilities": [
+   "cute-charm",
+   "competitive"
+  ],
+  "moves": [
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "wild-charge",
+    "name": "Wild Charge",
+    "type": "electric",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 25
+   },
+   {
+    "id": "nasty-plot",
+    "name": "Nasty Plot",
+    "type": "dark",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Meowth",
+  "types": [
+   "normal"
+  ],
+  "rarity": "common",
+  "basePrice": 2,
+  "hp": 40,
+  "attack": 45,
+  "defense": 35,
+  "spAttack": 40,
+  "spDefense": 40,
+  "speed": 90,
+  "ability": "pickup",
+  "abilities": [
+   "pickup",
+   "technician"
+  ],
+  "moves": [
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "foul-play",
+    "name": "Foul Play",
+    "type": "dark",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "feint",
+    "name": "Feint",
+    "type": "normal",
+    "category": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "headbutt",
+    "name": "Headbutt",
+    "type": "normal",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Psyduck",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 50,
+  "attack": 52,
+  "defense": 48,
+  "spAttack": 65,
+  "spDefense": 50,
+  "speed": 55,
+  "ability": "damp",
+  "abilities": [
+   "damp",
+   "cloud-nine"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Arcanine",
+  "types": [
+   "fire"
+  ],
+  "rarity": "epic",
+  "basePrice": 9,
+  "hp": 90,
+  "attack": 110,
+  "defense": 80,
+  "spAttack": 100,
+  "spDefense": 80,
+  "speed": 95,
+  "ability": "intimidate",
+  "abilities": [
+   "intimidate",
+   "flash-fire"
+  ],
+  "moves": [
+   {
+    "id": "incinerate",
+    "name": "Incinerate",
+    "type": "fire",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "extreme-speed",
+    "name": "Extreme Speed",
+    "type": "normal",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Abra",
+  "types": [
+   "psychic"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 25,
+  "attack": 20,
+  "defense": 15,
+  "spAttack": 105,
+  "spDefense": 55,
+  "speed": 90,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize",
+   "inner-focus"
+  ],
+  "moves": [
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "calm-mind",
+    "name": "Calm Mind",
+    "type": "psychic",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 1
+     },
+     {
+      "stat": "spd",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Alakazam",
+  "types": [
+   "psychic"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 55,
+  "attack": 50,
+  "defense": 45,
+  "spAttack": 135,
+  "spDefense": 95,
+  "speed": 120,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize",
+   "inner-focus"
+  ],
+  "moves": [
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "nasty-plot",
+    "name": "Nasty Plot",
+    "type": "dark",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Machop",
+  "types": [
+   "fighting"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 70,
+  "attack": 80,
+  "defense": 50,
+  "spAttack": 35,
+  "spDefense": 35,
+  "speed": 35,
+  "ability": "guts",
+  "abilities": [
+   "guts",
+   "no-guard"
+  ],
+  "moves": [
+   {
+    "id": "cross-chop",
+    "name": "Cross Chop",
+    "type": "fighting",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "mach-punch",
+    "name": "Mach Punch",
+    "type": "fighting",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Machamp",
+  "types": [
+   "fighting"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 90,
+  "attack": 130,
+  "defense": 80,
+  "spAttack": 65,
+  "spDefense": 85,
+  "speed": 55,
+  "ability": "guts",
+  "abilities": [
+   "guts",
+   "no-guard"
+  ],
+  "moves": [
+   {
+    "id": "cross-chop",
+    "name": "Cross Chop",
+    "type": "fighting",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "mach-punch",
+    "name": "Mach Punch",
+    "type": "fighting",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Geodude",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 40,
+  "attack": 80,
+  "defense": 100,
+  "spAttack": 30,
+  "spDefense": 30,
+  "speed": 20,
+  "ability": "rock-head",
+  "abilities": [
+   "rock-head",
+   "sturdy"
+  ],
+  "moves": [
+   {
+    "id": "stone-edge",
+    "name": "Stone Edge",
+    "type": "rock",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Golem",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "rarity": "rare",
+  "basePrice": 7,
+  "hp": 80,
+  "attack": 120,
+  "defense": 130,
+  "spAttack": 55,
+  "spDefense": 65,
+  "speed": 45,
+  "ability": "rock-head",
+  "abilities": [
+   "rock-head",
+   "sturdy"
+  ],
+  "moves": [
+   {
+    "id": "stone-edge",
+    "name": "Stone Edge",
+    "type": "rock",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Gastly",
+  "types": [
+   "ghost",
+   "poison"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 30,
+  "attack": 35,
+  "defense": 30,
+  "spAttack": 100,
+  "spDefense": 35,
+  "speed": 80,
+  "ability": "levitate",
+  "abilities": [
+   "levitate"
+  ],
+  "moves": [
+   {
+    "id": "hex",
+    "name": "Hex",
+    "type": "ghost",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "venoshock",
+    "name": "Venoshock",
+    "type": "poison",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dark-pulse",
+    "name": "Dark Pulse",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "shadow-sneak",
+    "name": "Shadow Sneak",
+    "type": "ghost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "name": "Gengar",
+  "types": [
+   "ghost",
+   "poison"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 60,
+  "attack": 65,
+  "defense": 60,
+  "spAttack": 130,
+  "spDefense": 75,
+  "speed": 110,
+  "ability": "cursed-body",
+  "abilities": [
+   "cursed-body"
+  ],
+  "moves": [
+   {
+    "id": "hex",
+    "name": "Hex",
+    "type": "ghost",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "venoshock",
+    "name": "Venoshock",
+    "type": "poison",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dark-pulse",
+    "name": "Dark Pulse",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "shadow-sneak",
+    "name": "Shadow Sneak",
+    "type": "ghost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "name": "Onix",
+  "types": [
+   "rock",
+   "ground"
+  ],
+  "rarity": "common",
+  "basePrice": 5,
+  "hp": 35,
+  "attack": 45,
+  "defense": 160,
+  "spAttack": 30,
+  "spDefense": 45,
+  "speed": 70,
+  "ability": "rock-head",
+  "abilities": [
+   "rock-head",
+   "sturdy"
+  ],
+  "moves": [
+   {
+    "id": "head-smash",
+    "name": "Head Smash",
+    "type": "rock",
+    "category": "physical",
+    "power": 150,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 50
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "dragon-dance",
+    "name": "Dragon Dance",
+    "type": "dragon",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "spe",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "name": "Cubone",
+  "types": [
+   "ground"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 50,
+  "attack": 50,
+  "defense": 95,
+  "spAttack": 40,
+  "spDefense": 50,
+  "speed": 35,
+  "ability": "rock-head",
+  "abilities": [
+   "rock-head",
+   "lightning-rod"
+  ],
+  "moves": [
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "bonemerang",
+    "name": "Bonemerang",
+    "type": "ground",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 2
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "name": "Magikarp",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 2,
+  "hp": 20,
+  "attack": 10,
+  "defense": 55,
+  "spAttack": 15,
+  "spDefense": 20,
+  "speed": 80,
+  "ability": "swift-swim",
+  "abilities": [
+   "swift-swim"
+  ],
+  "moves": [
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "facade",
+    "name": "Facade",
+    "type": "normal",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "tackle",
+    "name": "Tackle",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "name": "Gyarados",
+  "types": [
+   "water",
+   "flying"
+  ],
+  "rarity": "epic",
+  "basePrice": 9,
+  "hp": 95,
+  "attack": 125,
+  "defense": 79,
+  "spAttack": 60,
+  "spDefense": 100,
+  "speed": 81,
+  "ability": "intimidate",
+  "abilities": [
+   "intimidate"
+  ],
+  "moves": [
+   {
+    "id": "aqua-tail",
+    "name": "Aqua Tail",
+    "type": "water",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-dance",
+    "name": "Dragon Dance",
+    "type": "dragon",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "spe",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "thrash",
+    "name": "Thrash",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "name": "Lapras",
+  "types": [
+   "water",
+   "ice"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 130,
+  "attack": 85,
+  "defense": 80,
+  "spAttack": 85,
+  "spDefense": 95,
+  "speed": 60,
+  "ability": "water-absorb",
+  "abilities": [
+   "water-absorb",
+   "shell-armor"
+  ],
+  "moves": [
+   {
+    "id": "waterfall",
+    "name": "Waterfall",
+    "type": "water",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "icicle-spear",
+    "name": "Icicle Spear",
+    "type": "ice",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 5
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "ice-shard",
+    "name": "Ice Shard",
+    "type": "ice",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "name": "Eevee",
+  "types": [
+   "normal"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 55,
+  "attack": 55,
+  "defense": 50,
+  "spAttack": 45,
+  "spDefense": 65,
+  "speed": 55,
+  "ability": "run-away",
+  "abilities": [
+   "run-away",
+   "adaptability"
+  ],
+  "moves": [
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "double-kick",
+    "name": "Double Kick",
+    "type": "fighting",
+    "category": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 2
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "headbutt",
+    "name": "Headbutt",
+    "type": "normal",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "name": "Vaporeon",
+  "types": [
+   "water"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 130,
+  "attack": 65,
+  "defense": 60,
+  "spAttack": 110,
+  "spDefense": 95,
+  "speed": 65,
+  "ability": "water-absorb",
+  "abilities": [
+   "water-absorb"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "disarming-voice",
+    "name": "Disarming Voice",
+    "type": "fairy",
+    "category": "special",
+    "power": 40,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "name": "Jolteon",
+  "types": [
+   "electric"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 65,
+  "attack": 65,
+  "defense": 60,
+  "spAttack": 110,
+  "spDefense": 95,
+  "speed": 130,
+  "ability": "volt-absorb",
+  "abilities": [
+   "volt-absorb"
+  ],
+  "moves": [
+   {
+    "id": "shock-wave",
+    "name": "Shock Wave",
+    "type": "electric",
+    "category": "special",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "pin-missile",
+    "name": "Pin Missile",
+    "type": "bug",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 5
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hyper-voice",
+    "name": "Hyper Voice",
+    "type": "normal",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "name": "Flareon",
+  "types": [
+   "fire"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 65,
+  "attack": 130,
+  "defense": 60,
+  "spAttack": 95,
+  "spDefense": 110,
+  "speed": 65,
+  "ability": "flash-fire",
+  "abilities": [
+   "flash-fire"
+  ],
+  "moves": [
+   {
+    "id": "incinerate",
+    "name": "Incinerate",
+    "type": "fire",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-kick",
+    "name": "Double Kick",
+    "type": "fighting",
+    "category": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 2
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "name": "Snorlax",
+  "types": [
+   "normal"
+  ],
+  "rarity": "epic",
+  "basePrice": 9,
+  "hp": 160,
+  "attack": 110,
+  "defense": 65,
+  "spAttack": 65,
+  "spDefense": 110,
+  "speed": 30,
+  "ability": "immunity",
+  "abilities": [
+   "immunity",
+   "thick-fat"
+  ],
+  "moves": [
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   },
+   {
+    "id": "mega-kick",
+    "name": "Mega Kick",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 75,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "name": "Articuno",
+  "types": [
+   "ice",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 16,
+  "hp": 90,
+  "attack": 85,
+  "defense": 100,
+  "spAttack": 95,
+  "spDefense": 125,
+  "speed": 85,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "frost-breath",
+    "name": "Frost Breath",
+    "type": "ice",
+    "category": "special",
+    "power": 60,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 6,
+    "charge": false
+   },
+   {
+    "id": "air-slash",
+    "name": "Air Slash",
+    "type": "flying",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "water-gun",
+    "name": "Water Gun",
+    "type": "water",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "ice-shard",
+    "name": "Ice Shard",
+    "type": "ice",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "name": "Zapdos",
+  "types": [
+   "electric",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 16,
+  "hp": 90,
+  "attack": 90,
+  "defense": 85,
+  "spAttack": 125,
+  "spDefense": 90,
+  "speed": 100,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "shock-wave",
+    "name": "Shock Wave",
+    "type": "electric",
+    "category": "special",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brave-bird",
+    "name": "Brave Bird",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "roost",
+    "name": "Roost",
+    "type": "flying",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "heal": 50
+   },
+   {
+    "id": "air-cutter",
+    "name": "Air Cutter",
+    "type": "flying",
+    "category": "special",
+    "power": 60,
+    "accuracy": 95,
+    "pp": 25,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "name": "Moltres",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 16,
+  "hp": 90,
+  "attack": 100,
+  "defense": 90,
+  "spAttack": 125,
+  "spDefense": 85,
+  "speed": 90,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "incinerate",
+    "name": "Incinerate",
+    "type": "fire",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "air-slash",
+    "name": "Air Slash",
+    "type": "flying",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "roost",
+    "name": "Roost",
+    "type": "flying",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "heal": 50
+   },
+   {
+    "id": "brave-bird",
+    "name": "Brave Bird",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "name": "Dratini",
+  "types": [
+   "dragon"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 41,
+  "attack": 64,
+  "defense": 45,
+  "spAttack": 50,
+  "spDefense": 50,
+  "speed": 50,
+  "ability": "shed-skin",
+  "abilities": [
+   "shed-skin"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aqua-tail",
+    "name": "Aqua Tail",
+    "type": "water",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "extreme-speed",
+    "name": "Extreme Speed",
+    "type": "normal",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "scale-shot",
+    "name": "Scale Shot",
+    "type": "dragon",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 5
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "name": "Dragonite",
+  "types": [
+   "dragon",
+   "flying"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 91,
+  "attack": 134,
+  "defense": 95,
+  "spAttack": 100,
+  "spDefense": 100,
+  "speed": 80,
+  "ability": "inner-focus",
+  "abilities": [
+   "inner-focus"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dual-wingbeat",
+    "name": "Dual Wingbeat",
+    "type": "flying",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 2
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "extreme-speed",
+    "name": "Extreme Speed",
+    "type": "normal",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "name": "Mewtwo",
+  "types": [
+   "psychic"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 106,
+  "attack": 110,
+  "defense": 90,
+  "spAttack": 154,
+  "spDefense": 90,
+  "speed": 130,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "psystrike",
+    "name": "Psystrike",
+    "type": "psychic",
+    "category": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aura-sphere",
+    "name": "Aura Sphere",
+    "type": "fighting",
+    "category": "special",
+    "power": 80,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "name": "Mew",
+  "types": [
+   "psychic"
+  ],
+  "rarity": "legendary",
+  "basePrice": 16,
+  "hp": 100,
+  "attack": 100,
+  "defense": 100,
+  "spAttack": 100,
+  "spDefense": 100,
+  "speed": 100,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize"
+  ],
+  "moves": [
+   {
+    "id": "psychic-fangs",
+    "name": "Psychic Fangs",
+    "type": "psychic",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "name": "Chikorita",
+  "types": [
+   "grass"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 45,
+  "attack": 49,
+  "defense": 65,
+  "spAttack": 49,
+  "spDefense": 65,
+  "speed": 45,
+  "ability": "overgrow",
+  "abilities": [
+   "overgrow"
+  ],
+  "moves": [
+   {
+    "id": "bullet-seed",
+    "name": "Bullet Seed",
+    "type": "grass",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 5
+   },
+   {
+    "id": "knock-off",
+    "name": "Knock Off",
+    "type": "dark",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "seed-bomb",
+    "name": "Seed Bomb",
+    "type": "grass",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "name": "Cyndaquil",
+  "types": [
+   "fire"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 39,
+  "attack": 52,
+  "defense": 43,
+  "spAttack": 60,
+  "spDefense": 50,
+  "speed": 65,
+  "ability": "blaze",
+  "abilities": [
+   "blaze"
+  ],
+  "moves": [
+   {
+    "id": "eruption",
+    "name": "Eruption",
+    "type": "fire",
+    "category": "special",
+    "power": 150,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "wild-charge",
+    "name": "Wild Charge",
+    "type": "electric",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 25
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "fire-pledge",
+    "name": "Fire Pledge",
+    "type": "fire",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "name": "Totodile",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 50,
+  "attack": 65,
+  "defense": 64,
+  "spAttack": 44,
+  "spDefense": 48,
+  "speed": 43,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "aqua-tail",
+    "name": "Aqua Tail",
+    "type": "water",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aqua-jet",
+    "name": "Aqua Jet",
+    "type": "water",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "thrash",
+    "name": "Thrash",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "name": "Ampharos",
+  "types": [
+   "electric"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 90,
+  "attack": 75,
+  "defense": 85,
+  "spAttack": 115,
+  "spDefense": 90,
+  "speed": 55,
+  "ability": "static",
+  "abilities": [
+   "static"
+  ],
+  "moves": [
+   {
+    "id": "shock-wave",
+    "name": "Shock Wave",
+    "type": "electric",
+    "category": "special",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   },
+   {
+    "id": "power-gem",
+    "name": "Power Gem",
+    "type": "rock",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "name": "Espeon",
+  "types": [
+   "psychic"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 65,
+  "attack": 65,
+  "defense": 60,
+  "spAttack": 130,
+  "spDefense": 95,
+  "speed": 110,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize"
+  ],
+  "moves": [
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "power-gem",
+    "name": "Power Gem",
+    "type": "rock",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "expanding-force",
+    "name": "Expanding Force",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "name": "Umbreon",
+  "types": [
+   "dark"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 95,
+  "attack": 65,
+  "defense": 110,
+  "spAttack": 60,
+  "spDefense": 130,
+  "speed": 65,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize"
+  ],
+  "moves": [
+   {
+    "id": "foul-play",
+    "name": "Foul Play",
+    "type": "dark",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "disarming-voice",
+    "name": "Disarming Voice",
+    "type": "fairy",
+    "category": "special",
+    "power": 40,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "lash-out",
+    "name": "Lash Out",
+    "type": "dark",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "name": "Scizor",
+  "types": [
+   "bug",
+   "steel"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 70,
+  "attack": 130,
+  "defense": 100,
+  "spAttack": 55,
+  "spDefense": 80,
+  "speed": 65,
+  "ability": "swarm",
+  "abilities": [
+   "swarm",
+   "technician"
+  ],
+  "moves": [
+   {
+    "id": "x-scissor",
+    "name": "X Scissor",
+    "type": "bug",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 214,
+  "name": "Heracross",
+  "types": [
+   "bug",
+   "fighting"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 80,
+  "attack": 125,
+  "defense": 75,
+  "spAttack": 40,
+  "spDefense": 95,
+  "speed": 85,
+  "ability": "swarm",
+  "abilities": [
+   "swarm",
+   "guts"
+  ],
+  "moves": [
+   {
+    "id": "megahorn",
+    "name": "Megahorn",
+    "type": "bug",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 248,
+  "name": "Tyranitar",
+  "types": [
+   "rock",
+   "dark"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 100,
+  "attack": 134,
+  "defense": 110,
+  "spAttack": 95,
+  "spDefense": 100,
+  "speed": 61,
+  "ability": "sand-stream",
+  "abilities": [
+   "sand-stream"
+  ],
+  "moves": [
+   {
+    "id": "stone-edge",
+    "name": "Stone Edge",
+    "type": "rock",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "foul-play",
+    "name": "Foul Play",
+    "type": "dark",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-dance",
+    "name": "Dragon Dance",
+    "type": "dragon",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "spe",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 249,
+  "name": "Lugia",
+  "types": [
+   "psychic",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 106,
+  "attack": 90,
+  "defense": 130,
+  "spAttack": 90,
+  "spDefense": 154,
+  "speed": 110,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "zen-headbutt",
+    "name": "Zen Headbutt",
+    "type": "psychic",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "brave-bird",
+    "name": "Brave Bird",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "calm-mind",
+    "name": "Calm Mind",
+    "type": "psychic",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 1
+     },
+     {
+      "stat": "spd",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "name": "Ho Oh",
+  "types": [
+   "fire",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 106,
+  "attack": 130,
+  "defense": 90,
+  "spAttack": 110,
+  "spDefense": 154,
+  "speed": 90,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "incinerate",
+    "name": "Incinerate",
+    "type": "fire",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brave-bird",
+    "name": "Brave Bird",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "calm-mind",
+    "name": "Calm Mind",
+    "type": "psychic",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 1
+     },
+     {
+      "stat": "spd",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 252,
+  "name": "Treecko",
+  "types": [
+   "grass"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 40,
+  "attack": 45,
+  "defense": 35,
+  "spAttack": 65,
+  "spDefense": 55,
+  "speed": 70,
+  "ability": "overgrow",
+  "abilities": [
+   "overgrow"
+  ],
+  "moves": [
+   {
+    "id": "grass-pledge",
+    "name": "Grass Pledge",
+    "type": "grass",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brick-break",
+    "name": "Brick Break",
+    "type": "fighting",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "magical-leaf",
+    "name": "Magical Leaf",
+    "type": "grass",
+    "category": "special",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "name": "Torchic",
+  "types": [
+   "fire"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 45,
+  "attack": 60,
+  "defense": 40,
+  "spAttack": 70,
+  "spDefense": 50,
+  "speed": 45,
+  "ability": "blaze",
+  "abilities": [
+   "blaze"
+  ],
+  "moves": [
+   {
+    "id": "fire-pledge",
+    "name": "Fire Pledge",
+    "type": "fire",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "night-slash",
+    "name": "Night Slash",
+    "type": "dark",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "flame-burst",
+    "name": "Flame Burst",
+    "type": "fire",
+    "category": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 258,
+  "name": "Mudkip",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 50,
+  "attack": 70,
+  "defense": 50,
+  "spAttack": 50,
+  "spDefense": 50,
+  "speed": 40,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "waterfall",
+    "name": "Waterfall",
+    "type": "water",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "rock-slide",
+    "name": "Rock Slide",
+    "type": "rock",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 282,
+  "name": "Gardevoir",
+  "types": [
+   "psychic",
+   "fairy"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 68,
+  "attack": 65,
+  "defense": 65,
+  "spAttack": 125,
+  "spDefense": 115,
+  "speed": 80,
+  "ability": "synchronize",
+  "abilities": [
+   "synchronize",
+   "trace"
+  ],
+  "moves": [
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aura-sphere",
+    "name": "Aura Sphere",
+    "type": "fighting",
+    "category": "special",
+    "power": 80,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 302,
+  "name": "Sableye",
+  "types": [
+   "dark",
+   "ghost"
+  ],
+  "rarity": "common",
+  "basePrice": 5,
+  "hp": 50,
+  "attack": 75,
+  "defense": 75,
+  "spAttack": 65,
+  "spDefense": 65,
+  "speed": 50,
+  "ability": "keen-eye",
+  "abilities": [
+   "keen-eye",
+   "stall"
+  ],
+  "moves": [
+   {
+    "id": "foul-play",
+    "name": "Foul Play",
+    "type": "dark",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "shadow-claw",
+    "name": "Shadow Claw",
+    "type": "ghost",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "x-scissor",
+    "name": "X Scissor",
+    "type": "bug",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "shadow-sneak",
+    "name": "Shadow Sneak",
+    "type": "ghost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "name": "Aggron",
+  "types": [
+   "steel",
+   "rock"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 70,
+  "attack": 110,
+  "defense": 180,
+  "spAttack": 60,
+  "spDefense": 60,
+  "speed": 50,
+  "ability": "sturdy",
+  "abilities": [
+   "sturdy",
+   "rock-head"
+  ],
+  "moves": [
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "head-smash",
+    "name": "Head Smash",
+    "type": "rock",
+    "category": "physical",
+    "power": 150,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 50
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "protect",
+    "name": "Protect",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 4,
+    "crit": 0,
+    "charge": false,
+    "protect": true
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "name": "Flygon",
+  "types": [
+   "ground",
+   "dragon"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 80,
+  "attack": 100,
+  "defense": 80,
+  "spAttack": 80,
+  "spDefense": 80,
+  "speed": 100,
+  "ability": "levitate",
+  "abilities": [
+   "levitate"
+  ],
+  "moves": [
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "stone-edge",
+    "name": "Stone Edge",
+    "type": "rock",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 334,
+  "name": "Altaria",
+  "types": [
+   "dragon",
+   "flying"
+  ],
+  "rarity": "rare",
+  "basePrice": 7,
+  "hp": 75,
+  "attack": 70,
+  "defense": 90,
+  "spAttack": 70,
+  "spDefense": 105,
+  "speed": 80,
+  "ability": "natural-cure",
+  "abilities": [
+   "natural-cure"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "brave-bird",
+    "name": "Brave Bird",
+    "type": "flying",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-dance",
+    "name": "Dragon Dance",
+    "type": "dragon",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "spe",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 359,
+  "name": "Absol",
+  "types": [
+   "dark"
+  ],
+  "rarity": "rare",
+  "basePrice": 7,
+  "hp": 65,
+  "attack": 130,
+  "defense": 60,
+  "spAttack": 75,
+  "spDefense": 60,
+  "speed": 75,
+  "ability": "pressure",
+  "abilities": [
+   "pressure",
+   "super-luck"
+  ],
+  "moves": [
+   {
+    "id": "foul-play",
+    "name": "Foul Play",
+    "type": "dark",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "megahorn",
+    "name": "Megahorn",
+    "type": "bug",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "double-edge",
+    "name": "Double Edge",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   }
+  ]
+ },
+ {
+  "id": 373,
+  "name": "Salamence",
+  "types": [
+   "dragon",
+   "flying"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 95,
+  "attack": 135,
+  "defense": 80,
+  "spAttack": 110,
+  "spDefense": 80,
+  "speed": 100,
+  "ability": "intimidate",
+  "abilities": [
+   "intimidate"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dual-wingbeat",
+    "name": "Dual Wingbeat",
+    "type": "flying",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "minHits": 2,
+    "maxHits": 2
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-dance",
+    "name": "Dragon Dance",
+    "type": "dragon",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "spe",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 376,
+  "name": "Metagross",
+  "types": [
+   "steel",
+   "psychic"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 80,
+  "attack": 135,
+  "defense": 130,
+  "spAttack": 95,
+  "spDefense": 90,
+  "speed": 70,
+  "ability": "clear-body",
+  "abilities": [
+   "clear-body"
+  ],
+  "moves": [
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "psychic-fangs",
+    "name": "Psychic Fangs",
+    "type": "psychic",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "bullet-punch",
+    "name": "Bullet Punch",
+    "type": "steel",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "name": "Rayquaza",
+  "types": [
+   "dragon",
+   "flying"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 105,
+  "attack": 150,
+  "defense": 90,
+  "spAttack": 150,
+  "spDefense": 90,
+  "speed": 95,
+  "ability": "air-lock",
+  "abilities": [
+   "air-lock"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aerial-ace",
+    "name": "Aerial Ace",
+    "type": "flying",
+    "category": "physical",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "extreme-speed",
+    "name": "Extreme Speed",
+    "type": "normal",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "name": "Piplup",
+  "types": [
+   "water"
+  ],
+  "rarity": "common",
+  "basePrice": 3,
+  "hp": 53,
+  "attack": 51,
+  "defense": 53,
+  "spAttack": 61,
+  "spDefense": 56,
+  "speed": 40,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "drill-peck",
+    "name": "Drill Peck",
+    "type": "flying",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "roost",
+    "name": "Roost",
+    "type": "flying",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "heal": 50
+   },
+   {
+    "id": "hydro-pump",
+    "name": "Hydro Pump",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 445,
+  "name": "Garchomp",
+  "types": [
+   "dragon",
+   "ground"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 108,
+  "attack": 130,
+  "defense": 95,
+  "spAttack": 80,
+  "spDefense": 85,
+  "speed": 102,
+  "ability": "sand-veil",
+  "abilities": [
+   "sand-veil"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "vacuum-wave",
+    "name": "Vacuum Wave",
+    "type": "fighting",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 448,
+  "name": "Lucario",
+  "types": [
+   "fighting",
+   "steel"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 70,
+  "attack": 110,
+  "defense": 70,
+  "spAttack": 115,
+  "spDefense": 70,
+  "speed": 90,
+  "ability": "steadfast",
+  "abilities": [
+   "steadfast",
+   "inner-focus"
+  ],
+  "moves": [
+   {
+    "id": "aura-sphere",
+    "name": "Aura Sphere",
+    "type": "fighting",
+    "category": "special",
+    "power": 80,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "bullet-punch",
+    "name": "Bullet Punch",
+    "type": "steel",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "extreme-speed",
+    "name": "Extreme Speed",
+    "type": "normal",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 2,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 483,
+  "name": "Dialga",
+  "types": [
+   "steel",
+   "dragon"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 100,
+  "attack": 120,
+  "defense": 120,
+  "spAttack": 150,
+  "spDefense": 100,
+  "speed": 90,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "iron-head",
+    "name": "Iron Head",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 30
+   },
+   {
+    "id": "dragon-pulse",
+    "name": "Dragon Pulse",
+    "type": "dragon",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "aura-sphere",
+    "name": "Aura Sphere",
+    "type": "fighting",
+    "category": "special",
+    "power": 80,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "bulk-up",
+    "name": "Bulk Up",
+    "type": "fighting",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 1
+     },
+     {
+      "stat": "def",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 487,
+  "name": "Giratina",
+  "types": [
+   "ghost",
+   "dragon"
+  ],
+  "rarity": "legendary",
+  "basePrice": 18,
+  "hp": 150,
+  "attack": 100,
+  "defense": 120,
+  "spAttack": 100,
+  "spDefense": 120,
+  "speed": 90,
+  "ability": "pressure",
+  "abilities": [
+   "pressure"
+  ],
+  "moves": [
+   {
+    "id": "shadow-claw",
+    "name": "Shadow Claw",
+    "type": "ghost",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "shadow-sneak",
+    "name": "Shadow Sneak",
+    "type": "ghost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 571,
+  "name": "Zoroark",
+  "types": [
+   "dark"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 60,
+  "attack": 105,
+  "defense": 60,
+  "spAttack": 120,
+  "spDefense": 60,
+  "speed": 105,
+  "ability": "illusion",
+  "abilities": [
+   "illusion"
+  ],
+  "moves": [
+   {
+    "id": "dark-pulse",
+    "name": "Dark Pulse",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "hex",
+    "name": "Hex",
+    "type": "ghost",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "swords-dance",
+    "name": "Swords Dance",
+    "type": "normal",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "atk",
+      "change": 2
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   },
+   {
+    "id": "uproar",
+    "name": "Uproar",
+    "type": "normal",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 609,
+  "name": "Chandelure",
+  "types": [
+   "ghost",
+   "fire"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 60,
+  "attack": 55,
+  "defense": 90,
+  "spAttack": 145,
+  "spDefense": 90,
+  "speed": 80,
+  "ability": "flash-fire",
+  "abilities": [
+   "flash-fire",
+   "flame-body"
+  ],
+  "moves": [
+   {
+    "id": "hex",
+    "name": "Hex",
+    "type": "ghost",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "flame-burst",
+    "name": "Flame Burst",
+    "type": "fire",
+    "category": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dark-pulse",
+    "name": "Dark Pulse",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "calm-mind",
+    "name": "Calm Mind",
+    "type": "psychic",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "stats": [
+     {
+      "stat": "spa",
+      "change": 1
+     },
+     {
+      "stat": "spd",
+      "change": 1
+     }
+    ],
+    "statChance": 100,
+    "statTarget": "self"
+   }
+  ]
+ },
+ {
+  "id": 658,
+  "name": "Greninja",
+  "types": [
+   "water",
+   "dark"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 72,
+  "attack": 95,
+  "defense": 67,
+  "spAttack": 103,
+  "spDefense": 71,
+  "speed": 122,
+  "ability": "torrent",
+  "abilities": [
+   "torrent"
+  ],
+  "moves": [
+   {
+    "id": "surf",
+    "name": "Surf",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "dark-pulse",
+    "name": "Dark Pulse",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 20
+   },
+   {
+    "id": "extrasensory",
+    "name": "Extrasensory",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "flinch": 10
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 700,
+  "name": "Sylveon",
+  "types": [
+   "fairy"
+  ],
+  "rarity": "epic",
+  "basePrice": 8,
+  "hp": 95,
+  "attack": 65,
+  "defense": 65,
+  "spAttack": 110,
+  "spDefense": 130,
+  "speed": 60,
+  "ability": "cute-charm",
+  "abilities": [
+   "cute-charm"
+  ],
+  "moves": [
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "psyshock",
+    "name": "Psyshock",
+    "type": "psychic",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hyper-voice",
+    "name": "Hyper Voice",
+    "type": "normal",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 778,
+  "name": "Mimikyu",
+  "types": [
+   "ghost",
+   "fairy"
+  ],
+  "rarity": "rare",
+  "basePrice": 7,
+  "hp": 55,
+  "attack": 90,
+  "defense": 80,
+  "spAttack": 50,
+  "spDefense": 105,
+  "speed": 96,
+  "ability": "disguise",
+  "abilities": [
+   "disguise"
+  ],
+  "moves": [
+   {
+    "id": "shadow-claw",
+    "name": "Shadow Claw",
+    "type": "ghost",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 1,
+    "charge": false
+   },
+   {
+    "id": "dazzling-gleam",
+    "name": "Dazzling Gleam",
+    "type": "fairy",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "wood-hammer",
+    "name": "Wood Hammer",
+    "type": "grass",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "crit": 0,
+    "charge": false,
+    "recoil": 33
+   },
+   {
+    "id": "shadow-sneak",
+    "name": "Shadow Sneak",
+    "type": "ghost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ },
+ {
+  "id": 887,
+  "name": "Dragapult",
+  "types": [
+   "dragon",
+   "ghost"
+  ],
+  "rarity": "epic",
+  "basePrice": 10,
+  "hp": 88,
+  "attack": 120,
+  "defense": 75,
+  "spAttack": 100,
+  "spDefense": 75,
+  "speed": 142,
+  "ability": "clear-body",
+  "abilities": [
+   "clear-body",
+   "infiltrator"
+  ],
+  "moves": [
+   {
+    "id": "outrage",
+    "name": "Outrage",
+    "type": "dragon",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "hex",
+    "name": "Hex",
+    "type": "ghost",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "psychic-fangs",
+    "name": "Psychic Fangs",
+    "type": "psychic",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "crit": 0,
+    "charge": false
+   },
+   {
+    "id": "quick-attack",
+    "name": "Quick Attack",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "crit": 0,
+    "charge": false
+   }
+  ]
+ }
+]
