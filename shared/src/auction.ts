@@ -2,11 +2,15 @@ import type { CardDef, Rarity, Settings } from "./types";
 import { MIN_SQUAD } from "./types";
 import { type Rng, shuffle } from "./rng";
 
+/** Bid steps in lakh Berries: 5 L under 2 Cr, 10 L up to 5 Cr, then 25 L. */
 export function increment(current: number): number {
-  if (current < 20) return 1;
-  if (current <= 50) return 2;
-  return 5;
+  if (current < 200) return 5;
+  if (current <= 500) return 10;
+  return 25;
 }
+
+/** 1 unit = 1 lakh Berries. 100 L = 1 Cr. */
+export const fmtBerries = (n: number) => (n >= 100 ? `${+(n / 100).toFixed(2)} Cr` : `${n} L`);
 
 /** Lowest valid next bid for a lot. */
 export function minBid(price: number, currentBid: number | null): number {
@@ -27,10 +31,10 @@ export function validateBid(
   if (b.squadSize >= settings.squadMax) return "Squad full";
   if (leaderId === b.id) return "You already lead";
   const min = minBid(price, currentBid);
-  if (amount < min) return `Bid at least ${min}`;
-  if (amount > b.purse) return "Not enough Cr";
+  if (amount < min) return `Bid at least ${fmtBerries(min)}`;
+  if (amount > b.purse) return "Not enough Berries";
   const stillNeeded = Math.max(0, MIN_SQUAD - (b.squadSize + 1));
-  if (b.purse - amount < stillNeeded * reservePerSlot) return `Keep ${stillNeeded * reservePerSlot} Cr to fill your squad`;
+  if (b.purse - amount < stillNeeded * reservePerSlot) return `Keep ${fmtBerries(stillNeeded * reservePerSlot)} Berries to fill your squad`;
   return null;
 }
 
@@ -39,7 +43,6 @@ export function canStillBid(b: Bidder, price: number, settings: Settings, reserv
   return validateBid(b, price, price, null, null, settings, reservePerSlot) === null;
 }
 
-export const unsoldPrice = (basePrice: number) => Math.max(1, Math.ceil(basePrice / 2));
 
 const MIX: [Rarity, number][] = [["legendary", 0.1], ["epic", 0.3], ["rare", 0.3], ["common", 0.3]];
 

@@ -52,7 +52,7 @@ export interface CardDef {
 export type TypeChart = Record<string, Record<string, number>>;
 
 export interface Settings {
-  purse: number; // 50-200
+  purse: number; // lakh Berries, 500-2000 (5 Cr - 20 Cr)
   squadMax: number; // 3-10
   bidSeconds: number;
   poolSize: number;
@@ -67,7 +67,7 @@ export interface Settings {
 export type Mode = "tournament" | "league";
 export const ARENAS = ["basic", "fire", "water", "grass", "electric", "ice", "psychic", "dragon", "dark", "fairy"] as const;
 export const ARENA_BOOST = 1.3;
-export const DEFAULT_SETTINGS: Settings = { purse: 100, squadMax: 10, bidSeconds: 10, poolSize: 24, maxPlayers: 4, mode: "tournament", arena: "basic", types: [], tiers: ["legendary", "epic", "rare", "common"], aiLevel: "normal" };
+export const DEFAULT_SETTINGS: Settings = { purse: 1000, squadMax: 10, bidSeconds: 10, poolSize: 24, maxPlayers: 4, mode: "tournament", arena: "basic", types: [], tiers: ["legendary", "epic", "rare", "common"], aiLevel: "normal" };
 export const ALL_TYPES = ["normal", "fire", "water", "grass", "electric", "ice", "fighting", "poison", "ground", "flying", "psychic", "bug", "rock", "ghost", "dragon", "dark", "steel", "fairy"];
 export const TIERS: Rarity[] = ["legendary", "epic", "rare", "common"];
 export const MIN_SQUAD = 3;

@@ -1,4 +1,5 @@
 export * from "./model";
+export * from "./showdown";
 export * from "./stats";
 export * from "./typechart";
 export * from "./abilities";

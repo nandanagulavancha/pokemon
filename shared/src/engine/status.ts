@@ -1,4 +1,5 @@
 import type { Status, TypeChart } from "../types";
+import { boosted, randomizer, trunc } from "./showdown";
 import type { Rng } from "../rng";
 import { type BattleState, type BCard, type BEvent, type BSide, active } from "./model";
 import { abilityBlocksStatus } from "./abilities";
@@ -18,7 +19,7 @@ export function canStatus(c: BCard, s: Status, st: Pick<BattleState, "weather">)
 export function applyStatus(c: BCard, s: Status, side: BSide, st: Pick<BattleState, "weather">, rng: Rng, ev: BEvent[]): boolean {
   if (!canStatus(c, s, st)) return false;
   c.status = s;
-  if (s === "slp") c.sleepTurns = 1 + Math.floor(rng() * 3); // 1-3 turns
+  if (s === "slp") c.sleepTurns = 2 + Math.floor(rng() * 3); // counter 2-4 => asleep 1-3 turns (Showdown random(2,5))
   if (s === "tox") c.toxicCount = 0;
   ev.push({ t: "status", side: side.id, card: c.name, status: s });
   return true;
@@ -41,8 +42,9 @@ export function beforeMove(c: BCard, side: BSide, rng: Rng, ev: BEvent[]): strin
     if (c.confusion === 0) ev.push({ t: "fail", side: side.id, card: c.name, text: `${c.name} snapped out of confusion` });
     else if (rng() < 1 / 3) {
       // 40-power typeless physical hit on itself
-      const A = c.stats.atk * stageMult(c.stages.atk), D = c.stats.def * stageMult(c.stages.def);
-      const dmg = Math.max(1, Math.floor((Math.floor(Math.floor((Math.floor((2 * c.level) / 5 + 2) * 40 * A) / D) / 50) + 2) * (85 + Math.floor(rng() * 16)) / 100));
+      // Showdown getConfusionDamage: 40 BP typeless physical hit using its own boosted Atk/Def, no crit, normal roll
+      const A = boosted(c.stats.atk, c.stages.atk), D = boosted(c.stats.def, c.stages.def);
+      const dmg = Math.max(1, randomizer(trunc(trunc(trunc(trunc((2 * c.level) / 5 + 2) * 40 * A) / D) / 50) + 2, rng));
       c.hp = Math.max(0, c.hp - dmg);
       ev.push({ t: "residual", side: side.id, card: c.name, dmg, hp: c.hp, source: "confusion" });
       if (c.hp <= 0) ev.push({ t: "ko", side: side.id, card: c.name });
@@ -67,7 +69,7 @@ export function endOfTurn(st: BattleState, chart: TypeChart, ev: BEvent[]) {
     if (c.hp <= 0) continue;
     if (c.status === "brn") hurt(Math.floor(c.maxHp / 16), "burn");
     else if (c.status === "psn") hurt(Math.floor(c.maxHp / 8), "poison");
-    else if (c.status === "tox") hurt(Math.floor((c.maxHp * ++c.toxicCount) / 16), "toxic");
+    else if (c.status === "tox") hurt(Math.max(1, Math.floor(c.maxHp / 16)) * Math.min(15, ++c.toxicCount), "toxic");
   }
   if (st.weather && st.weatherTurns > 0 && --st.weatherTurns === 0) {
     st.weather = st.arenaWeather;

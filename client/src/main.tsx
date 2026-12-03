@@ -2,7 +2,8 @@ import { createRoot } from "react-dom/client";
 import { Fragment, useEffect, useState } from "react";
 import { Client, type Room } from "colyseus.js";
 import type { Action, BattleState, BEvent, CardDef, ItemId, MatchRecord, Move, Settings, Standing } from "@pab/shared";
-import { ALL_TYPES, ARENAS, ITEMS, TIERS, effectiveSpeed } from "@pab/shared";
+import { ALL_TYPES, ARENAS, ITEMS, TIERS, effectiveSpeed, fmtBerries, sellPrice } from "@pab/shared";
+const B = (n: number) => `🫐 ${fmtBerries(n)}`;
 import CARDS_DATA from "@pab/shared/data/cards.json";
 import TYPE_CHART from "@pab/shared/data/typechart.json";
 import EVOS from "@pab/shared/data/evolutions.json";
@@ -22,7 +23,7 @@ interface Tour {
 }
 interface View {
   phase: "lobby" | "auction" | "shop" | "battle" | "results"; startMs: number; code: string; you: string; hostId: string; settings: Settings; players: PView[];
-  auction: null | { lotNo: number; total: number; unsoldRound: boolean; card: CardDef; price: number; currentBid: number | null; leaderId: string | null; msLeft: number; minBid: number; result: string | null; paused: boolean };
+  auction: null | { lotNo: number; total: number; unsoldRound: boolean; card: CardDef; price: number; currentBid: number | null; leaderId: string | null; msLeft: number; minBid: number; result: string | null; paused: boolean; passed?: string[] };
   shopMsLeft: number; battle: BView | null; tour: Tour | null; log?: BEvent[];
   online?: boolean; chat?: { id: number; from: string; name: string; text: string }[];
 }
@@ -67,7 +68,7 @@ function Card({ c, price }: { c: CardDef; price?: number }) {
       <div className="moves">{c.moves.map((m) => (
         <div key={m.id} className="mv"><span className={`dot t-${m.type}`} />{m.name}<em>{moveTag(m)}</em><b>{m.category === "status" ? "—" : m.power}</b><small>{m.pp}pp</small></div>))}
       </div>
-      <div className="card-foot"><span className={`rar rar-${c.rarity}`}>{c.rarity}</span>{price != null && <span>Base {price} Cr</span>}</div>
+      <div className="card-foot"><span className={`rar rar-${c.rarity}`}>{c.rarity}</span>{price != null && <span>Base {B(price)}</span>}</div>
       <div className="shine" />
     </div>
   );
@@ -140,7 +141,7 @@ function App() {
           <div key={p.id} className={`purse glass ${p.id === view.you ? "me" : ""} ${view.auction?.leaderId === p.id ? "leading" : ""}`}>
             <Avatar p={p} />
             <div className="pname"><b>{p.name}{p.id === view.you ? " (you)" : ""}</b><span>{p.connected ? `${p.squad.length} cards` : "offline"}</span></div>
-            <div className="coins">{p.purse}<small>Cr</small></div>
+            <div className="coins">{fmtBerries(p.purse).split(" ")[0]}<small>{fmtBerries(p.purse).split(" ")[1]} 🫐</small></div>
           </div>))}
         </div>
       )}
@@ -283,7 +284,7 @@ function Lobby({ view, send, stamp }: P) {
         </div>
         <div className="dimtext">{s.aiLevel === "easy" ? "Makes simple choices and sometimes misplays." : s.aiLevel === "hard" ? "Plays type matchups, switches smartly, sets up and uses status." : "Picks strong moves, uses items, switches when it's in trouble."}</div>
         <h3>Rules</h3>
-        {field("maxPlayers", "Max trainers", 2, 8, 1)}{field("purse", "Purse (Cr)", 50, 200, 10)}{field("squadMax", "Max squad", 3, 10, 1)}{field("bidSeconds", "Bid timer (s)", 5, 30, 1)}{field("poolSize", "Cards in auction", 8, 71, 2)}
+        {field("maxPlayers", "Max trainers", 2, 8, 1)}{field("purse", "Purse (lakh 🫐)", 500, 2000, 100)}{field("squadMax", "Max squad", 3, 10, 1)}{field("bidSeconds", "Bid timer (s)", 5, 30, 1)}{field("poolSize", "Cards in auction", 8, 71, 2)}
       </section>
     </div>
   );
@@ -298,6 +299,8 @@ function Auction({ view, me, send, stamp }: P) {
   if (!a) return <div className="center glass panel">Shuffling the deck…</div>;
   const leader = view.players.find((p) => p.id === a.leaderId);
   const lead = a.leaderId === view.you;
+  const passed = a.passed?.includes(view.you) ?? false;
+  const passers = view.players.filter((p) => a.passed?.includes(p.id));
   const total = a.currentBid == null ? 4000 : view.settings.bidSeconds * 1000;
   return (
     <div className="auction">
@@ -312,14 +315,18 @@ function Auction({ view, me, send, stamp }: P) {
         {a.result ? <div className={`sold ${a.result.includes("unsold") ? "unsold" : ""}`}>{a.result.includes("unsold") ? "UNSOLD" : "SOLD!"}<small>{a.result}</small></div> : (<>
           <Ring ms={ms} total={total} />
           <div className="label">{a.currentBid == null ? "Opening price" : "Current bid"}</div>
-          <div key={a.currentBid ?? 0} className="bigbid">{a.currentBid ?? a.price}<small>Cr</small></div>
+          <div key={a.currentBid ?? 0} className="bigbid">{fmtBerries(a.currentBid ?? a.price).split(" ")[0]}<small>{fmtBerries(a.currentBid ?? a.price).split(" ")[1]} 🫐</small></div>
           <div className={`leader ${lead ? "me" : ""}`}>{leader ? (lead ? "🏆 You're winning" : `🔥 ${leader.name} leads`) : "No bids yet"}</div>
-          <button className="btn primary huge" disabled={lead || me.purse < a.minBid} onClick={() => send("bid", { amount: a.minBid })}>Bid {a.minBid} Cr</button>
+          {passed ? <div className="passed-note">🙅 You passed on this card</div> : (<>
+          <button className="btn primary huge" disabled={lead || me.purse < a.minBid} onClick={() => send("bid", { amount: a.minBid })}>Bid {B(a.minBid)}</button>
           <div className="row quick">
-            {[5, 10].map((d) => <button key={d} className="btn ghost" disabled={lead} onClick={() => send("bid", { amount: a.minBid + d })}>+{d}</button>)}
-            <input type="number" inputMode="numeric" placeholder="Custom" value={amount} onChange={(e) => setAmount(e.target.value)} />
+            {[10, 25, 50].map((d) => <button key={d} className="btn ghost" disabled={lead} onClick={() => send("bid", { amount: a.minBid + d })}>+{d} L</button>)}
+            <input type="number" inputMode="numeric" placeholder="Lakhs" value={amount} onChange={(e) => setAmount(e.target.value)} />
             <button className="btn ghost" disabled={!amount} onClick={() => { send("bid", { amount: Number(amount) }); setAmount(""); }}>Bid</button>
           </div>
+          <button className="btn pass" disabled={lead} onClick={() => send("pass")}>🙅 Pass on this card</button>
+          </>)}
+          {passers.length > 0 && <div className="dimtext">Passed: {passers.map((p) => p.id === view.you ? "You" : p.name).join(", ")}</div>}
           <div className="dimtext">Squad {me.squad.length}/{view.settings.squadMax} · need 3 to battle</div>
         </>)}
       </div>
@@ -340,7 +347,7 @@ function Shop({ view, me, send, stamp }: P) {
   const evoIdx = evolvable.some(([, i]) => i === evoCard) ? evoCard : evolvable[0]?.[1] ?? -1;
   return (
     <div className="shop">
-      <div className="shop-head glass"><div><h2>🛒 Poké Mart</h2><span className="dimtext">Leftover Cr is worth nothing after this. Spend it!</span></div><Ring ms={ms} total={45000} size={76} /></div>
+      <div className="shop-head glass"><div><h2>🛒 Poké Mart</h2><span className="dimtext">Leftover Berries are worth nothing after this. Unused items sell back for half.</span></div><Ring ms={ms} total={45000} size={76} /></div>
       <div className="items">
         {Object.values(ITEMS).map((it) => {
           const owned = it.id === "attack_charm" ? me.charms?.length ?? 0 : it.id === "evo_stone" ? me.bought?.evo_stone ?? 0 : me.items?.[it.id] ?? 0;
@@ -353,14 +360,15 @@ function Shop({ view, me, send, stamp }: P) {
                 <small className="dimtext">HP {me.squad[evoIdx].hp}→{evos[me.squad[evoIdx].id].hp} · ATK {me.squad[evoIdx].attack}→{evos[me.squad[evoIdx].id].attack}</small>
               </>) : <div className="dimtext">None of your Pokémon can evolve.</div>}
               <div className="buyrow">{owned > 0 && <span className="owned">×{owned} used</span>}
-                <button className="btn primary" disabled={me.shopDone || me.purse < it.price || !evolvable.length} onClick={() => send("buyItem", { itemId: it.id, cardIndex: evoIdx })}>{it.price} Cr</button></div>
+                <button className="btn primary" disabled={me.shopDone || me.purse < it.price || !evolvable.length} onClick={() => send("buyItem", { itemId: it.id, cardIndex: evoIdx })}>{B(it.price)}</button></div>
             </div>);
           return (
             <div key={it.id} className="item glass">
               <div className="icon">{ICONS[it.id]}</div><b>{it.name}</b><div className="dimtext">{it.desc}</div>
               {it.id === "attack_charm" && <select value={charmCard} onChange={(e) => setCharmCard(Number(e.target.value))}>{me.squad.map((c, i) => <option key={i} value={i} disabled={me.charms?.includes(i)}>{c.name}</option>)}</select>}
               <div className="buyrow">{owned > 0 && <span className="owned">×{owned}</span>}
-                <button className="btn primary" disabled={me.shopDone || me.purse < it.price} onClick={() => send("buyItem", { itemId: it.id, cardIndex: charmCard })}>{it.price} Cr</button></div>
+                {it.id !== "attack_charm" && (me.items?.[it.id] ?? 0) > 0 && <button className="btn ghost sm" disabled={me.shopDone} title="Sell back at half price" onClick={() => send("sellItem", { itemId: it.id })}>Sell {B(sellPrice(it.price))}</button>}
+                <button className="btn primary" disabled={me.shopDone || me.purse < it.price} onClick={() => send("buyItem", { itemId: it.id, cardIndex: charmCard })}>{B(it.price)}</button></div>
             </div>);
         })}
       </div>
@@ -598,9 +606,9 @@ function Battle({ view, me, send, stamp }: P) {
 function Standings({ tour, you, compact }: { tour: Tour; you: string; compact?: boolean }) {
   return (
     <div className={`standings ${compact ? "compact" : ""}`}>
-      <table><thead><tr><th>#</th><th>Trainer</th><th>W</th><th>D</th><th>L</th><th>Pts</th>{!compact && <th>Dmg</th>}</tr></thead>
+      <table><thead><tr><th>#</th><th>Trainer</th><th>W</th><th>D</th><th>L</th><th>Pts</th>{!compact && <th>Dmg</th>}{!compact && <th>Prize</th>}</tr></thead>
         <tbody>{tour.standings.map((s, i) => (
-          <tr key={s.id} className={s.id === you ? "me" : ""}><td>{i + 1}</td><td>{s.name}</td><td>{s.w}</td><td>{s.d}</td><td>{s.l}</td><td><b>{s.pts}</b></td>{!compact && <td>{s.dmg}</td>}</tr>))}
+          <tr key={s.id} className={s.id === you ? "me" : ""}><td>{i + 1}</td><td>{s.name}</td><td>{s.w}</td><td>{s.d}</td><td>{s.l}</td><td><b>{s.pts}</b></td>{!compact && <td>{s.dmg}</td>}{!compact && <td>{B(s.prize)}</td>}</tr>))}
         </tbody></table>
     </div>
   );

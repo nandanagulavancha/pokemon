@@ -1,7 +1,8 @@
 import type { Move, StatKey, Status, TypeChart } from "../types";
 import type { Rng } from "../rng";
 import { type BattleState, type BCard, type BEvent, type BSide, STRUGGLE, active, foeOf } from "./model";
-import { stageMult, STAT_NAMES } from "./stats";
+import { STAT_NAMES } from "./stats";
+import { MULTIHIT, boostedAccuracy } from "./showdown";
 import { typeEffectiveness } from "./typechart";
 import { calcDamage } from "./damage";
 import { applyStatus } from "./status";
@@ -18,14 +19,14 @@ export function changeStat(c: BCard, side: BSide, stat: StatKey, change: number,
 
 const heal = (c: BCard, side: BSide, amount: number, source: string, ev: BEvent[]) => {
   const before = c.hp;
-  c.hp = Math.min(c.maxHp, c.hp + Math.max(1, Math.floor(amount)));
+  c.hp = Math.min(c.maxHp, c.hp + Math.max(1, Math.round(amount))); // Gen 5+ heals and drains round (Showdown)
   if (c.hp > before) ev.push({ t: "heal", side: side.id, card: c.name, amount: c.hp - before, hp: c.hp, source });
 };
 
 function hitCount(m: Move, rng: Rng) {
   if (!m.minHits) return 1;
   if (m.minHits === m.maxHits) return m.minHits;
-  if (m.minHits === 2 && m.maxHits === 5) { const r = rng(); return r < 0.35 ? 2 : r < 0.7 ? 3 : r < 0.85 ? 4 : 5; } // Gen 5+ distribution
+  if (m.minHits === 2 && m.maxHits === 5) return MULTIHIT[Math.floor(rng() * MULTIHIT.length)]; // Gen 5+ distribution (Showdown)
   return m.minHits + Math.floor(rng() * (m.maxHits! - m.minHits + 1));
 }
 
@@ -56,8 +57,8 @@ export function executeMove(st: BattleState, side: BSide, moveId: string, movedF
   if (targetsFoe && target.hp <= 0) { ev.push({ t: "fail", side: side.id, card: user.name, text: "But there was no target..." }); return; }
 
   if (targetsFoe && move.accuracy != null) {
-    const acc = move.accuracy * stageMult(user.stages.acc - target.stages.eva, true);
-    if (rng() * 100 >= acc) { ev.push({ t: "miss", side: side.id, card: user.name }); return; }
+    const acc = boostedAccuracy(move.accuracy, user.stages.acc - target.stages.eva);
+    if (Math.floor(rng() * 100) >= acc) { ev.push({ t: "miss", side: side.id, card: user.name }); return; }
   }
 
   if (move.category !== "status") {
@@ -81,7 +82,7 @@ export function executeMove(st: BattleState, side: BSide, moveId: string, movedF
     if (move.drain) heal(user, side, (total * move.drain) / 100, "drain", ev);
     const recoil = move === STRUGGLE ? user.maxHp / 4 : move.recoil ? (total * move.recoil) / 100 : 0;
     if (recoil) {
-      const r = Math.max(1, Math.floor(recoil));
+      const r = Math.max(1, Math.round(recoil)); // Showdown: round, at least 1
       user.hp = Math.max(0, user.hp - r);
       ev.push({ t: "residual", side: side.id, card: user.name, dmg: r, hp: user.hp, source: "recoil" });
     }

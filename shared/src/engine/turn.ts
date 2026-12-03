@@ -1,4 +1,5 @@
 import type { Action, CardDef, ItemId, TypeChart, Weather } from "../types";
+import { boosted, modify } from "./showdown";
 import type { Rng } from "../rng";
 import { type BattleState, type BCard, type BEvent, type BSide, LEVEL, TURN_CAP, ZERO_STAGES, active, foeOf } from "./model";
 import { calcStats, stageMult } from "./stats";
@@ -29,7 +30,9 @@ export function createBattle(sides: { id: string; cards: BCard[]; items: Partial
 }
 
 export function effectiveSpeed(c: BCard, st: Pick<BattleState, "weather">) {
-  return Math.floor(c.stats.spe * stageMult(c.stages.spe) * speedAbilityMod(c, st.weather) * (c.status === "par" ? 0.5 : 1));
+  // Showdown order: boosted stat -> ability modifiers (chained) -> paralysis floor(x * 50 / 100)
+  const spe = modify(boosted(c.stats.spe, c.stages.spe), speedAbilityMod(c, st.weather));
+  return c.status === "par" ? Math.floor((spe * 50) / 100) : spe;
 }
 
 export const needsPick = (st: BattleState) => st.sides.some((s) => s.mustPick);

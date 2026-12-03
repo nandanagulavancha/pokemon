@@ -148,3 +148,19 @@ describe("AI", () => {
     }
   });
 });
+
+import { modify, chain, boosted, boostedAccuracy, randomizer } from "../src/engine/showdown";
+describe("Showdown arithmetic", () => {
+  it("rounds modifiers half down in 4096ths", () => {
+    expect(modify(100, 1.5)).toBe(150);
+    expect(modify(5, 0.5)).toBe(2); // 2.5 rounds down
+    expect(modify(7, 1.5)).toBe(10); // 10.5 rounds down
+    expect(modify(100, [5325, 4096])).toBe(130); // terrain 1.3x
+    expect(chain([1.5, 1.5])).toBe(2.25);
+  });
+  it("applies stat boosts, accuracy and the damage roll like the games", () => {
+    expect(boosted(100, 1)).toBe(150); expect(boosted(100, -1)).toBe(66); expect(boosted(100, 6)).toBe(400);
+    expect(boostedAccuracy(100, -1)).toBe(75); expect(boostedAccuracy(90, 1)).toBe(120);
+    expect(randomizer(100, () => 0, 85)).toBe(85); expect(randomizer(37, () => 0.999)).toBe(31);
+  });
+});

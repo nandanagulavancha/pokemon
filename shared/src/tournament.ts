@@ -1,7 +1,7 @@
 import type { Mode } from "./types";
 
-export interface MatchRecord { a: string; b: string; winner: string; dmg: Record<string, number> } // winner: id or "draw"
-export interface Standing { id: string; played: number; w: number; d: number; l: number; pts: number; dmg: number }
+export interface MatchRecord { a: string; b: string; winner: string; dmg: Record<string, number>; prize?: Record<string, number> } // winner: id or "draw"
+export interface Standing { id: string; played: number; w: number; d: number; l: number; pts: number; dmg: number; prize: number }
 
 /** League: everyone plays everyone once (circle method, so nobody plays twice in a row when avoidable). */
 export function leaguePairs(ids: string[]): [string, string][] {
@@ -35,11 +35,11 @@ export function nextPair(mode: Mode, order: string[], records: MatchRecord[]): [
 }
 
 export function standings(ids: string[], records: MatchRecord[]): Standing[] {
-  const t = new Map(ids.map((id) => [id, { id, played: 0, w: 0, d: 0, l: 0, pts: 0, dmg: 0 }]));
+  const t = new Map(ids.map((id) => [id, { id, played: 0, w: 0, d: 0, l: 0, pts: 0, dmg: 0, prize: 0 }]));
   for (const r of records) {
     for (const id of [r.a, r.b]) {
       const s = t.get(id)!;
-      s.played++; s.dmg += r.dmg[id] ?? 0;
+      s.played++; s.dmg += r.dmg[id] ?? 0; s.prize += r.prize?.[id] ?? 0;
       if (r.winner === "draw") { s.d++; s.pts += 1; } else if (r.winner === id) { s.w++; s.pts += 3; } else s.l++;
     }
   }

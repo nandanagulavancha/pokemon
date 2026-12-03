@@ -575,7 +575,7 @@ input:focus, select:focus { border-color: var(--p); box-shadow: 0 0 0 3px var(--
 .chip.type-chip { background: var(--sf); color: var(--onv); } .chip.type-chip.on { background: var(--p); color: var(--onp); box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); }
 .chip:disabled { opacity: 1; cursor: default; filter: none; } .chip:disabled:not(.on) { opacity: .5; }
 /* engine v2 */
-.stats.six{grid-template-columns:repeat(5,1fr)}
+.stats.six{grid-template-columns:1fr 1fr;column-gap:10px}.stats.six .stat{font-size:.85em}
 .ability{font-size:.7rem;font-weight:800;color:var(--onv);padding:0 8px;text-transform:capitalize}
 .hud .lv{font-size:.7rem;font-weight:800;color:var(--onv);margin:0 4px}
 .st{font-size:.62rem;font-weight:900;padding:1px 5px;border-radius:4px;color:#fff;margin-right:3px;letter-spacing:.04em}
@@ -599,3 +599,6 @@ input:focus, select:focus { border-color: var(--p); box-shadow: 0 0 0 3px var(--
 .chat-in input{flex:1;min-width:0}
 .dimtext.center{text-align:center;margin-top:8px}
 @media (max-width:700px){.chat{bottom:12px;right:12px}.chat-fab{width:46px;height:46px}}
+.btn.pass{width:100%;margin-top:6px;background:var(--sf2);color:var(--onv);border:1px dashed var(--ol)}
+.btn.pass:hover:not(:disabled){background:var(--badc);color:var(--bad)}
+.passed-note{padding:14px;border-radius:12px;background:var(--sf2);font-weight:800;text-align:center;color:var(--onv)}

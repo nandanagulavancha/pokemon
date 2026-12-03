@@ -20,18 +20,17 @@ export function abilityImmunity(def: BCard, move: Move): { immune: boolean; heal
   return { immune: false };
 }
 
-/** Multiplier on the attacking stat. */
-export function attackStatMod(atk: BCard, move: Move): number {
-  let m = 1;
-  if (PINCH[atk.ability] === move.type && atk.hp <= atk.maxHp / 3) m *= 1.5;
-  if (atk.ability === "guts" && atk.status && move.category === "physical") m *= 1.5;
-  if ((atk.ability === "huge-power" || atk.ability === "pure-power") && move.category === "physical") m *= 2;
+/** Modifiers on the attacking stat (Showdown ModifyAtk/ModifySpA events, chained in 4096ths). Thick Fat halves the attacker's stat, as in Showdown. */
+export function attackStatMods(atk: BCard, def: BCard, move: Move): number[] {
+  const m: number[] = [];
+  if (PINCH[atk.ability] === move.type && atk.hp <= atk.maxHp / 3) m.push(1.5);
+  if (atk.ability === "guts" && atk.status && move.category === "physical") m.push(1.5);
+  if ((atk.ability === "huge-power" || atk.ability === "pure-power") && move.category === "physical") m.push(2);
+  if (def.ability === "thick-fat" && (move.type === "fire" || move.type === "ice")) m.push(0.5);
   return m;
 }
 
-export const powerMod = (atk: BCard, move: Move) => (atk.ability === "technician" && move.power <= 60 ? 1.5 : 1);
 export const stabMult = (atk: BCard) => (atk.ability === "adaptability" ? 2 : 1.5);
-export const defenderMod = (def: BCard, move: Move) => (def.ability === "thick-fat" && (move.type === "fire" || move.type === "ice") ? 0.5 : 1);
 export const speedAbilityMod = (c: BCard, weather: Weather | null) => (weather && WEATHER_SPEED[c.ability] === weather ? 2 : 1);
 export const ignoresBurnPenalty = (c: BCard) => c.ability === "guts";
 export const preventsFlinch = (c: BCard) => c.ability === "inner-focus";

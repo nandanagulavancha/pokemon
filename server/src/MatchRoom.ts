@@ -3,7 +3,7 @@ import {
   type Action, type BEvent, type BattleState, type CardDef, type ItemId, type MatchRecord, type Phase, type Rng, type Settings,
   ALL_TYPES, TIERS, ARENAS, DEFAULT_SETTINGS, ITEMS, MIN_SQUAD, autoPick, buildPool, canBuy, canStillBid, champion, createBattle, makeRng, minBid,
   needsPick, nextPair, pickActive, resolveTurn, standings, startTurn, toBattleCard, totalMatches, unsoldPrice, chooseAction, choosePick, defaultAction,
-  validateAction, validateBid,
+  validateAction, validateBid, fmtBerries, increment, battlePrize, sellPrice,
 } from "@pab/shared";
 import { CARDS, EVOLUTIONS, TYPE_CHART } from "@pab/shared/src/data";
 
@@ -26,7 +26,7 @@ interface Player {
   botValue: number; botNextAt: number;
 }
 
-interface Lot { card: CardDef; price: number; currentBid: number | null; leaderId: string | null; endsAt: number; soldAt?: number; result?: string }
+interface Lot { passed: Set<string>; card: CardDef; price: number; currentBid: number | null; leaderId: string | null; endsAt: number; soldAt?: number; result?: string }
 
 const clamp = (v: unknown, lo: number, hi: number, d: number) => (typeof v === "number" && Number.isFinite(v) ? Math.min(hi, Math.max(lo, Math.round(v))) : d);
 const code = () => Array.from({ length: 6 }, () => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 32)]).join("");
@@ -78,7 +78,7 @@ export class MatchRoom extends Room {
     this.onMessage("settings", (c, m: Partial<Settings>) => {
       if (this.phase !== "lobby" || c.sessionId !== this.hostId || typeof m !== "object" || !m) return;
       this.settings = {
-        purse: clamp(m.purse, 50, 200, this.settings.purse),
+        purse: clamp(m.purse, 500, 2000, this.settings.purse),
         squadMax: clamp(m.squadMax, MIN_SQUAD, 10, this.settings.squadMax),
         bidSeconds: clamp(m.bidSeconds, 5, 30, this.settings.bidSeconds),
         poolSize: clamp(m.poolSize, 8, CARDS.length, this.settings.poolSize),
@@ -144,6 +144,7 @@ export class MatchRoom extends Room {
     });
 
     this.onMessage("bid", (c, m: { amount: number }) => this.bid(c.sessionId, Number(m?.amount), c));
+    this.onMessage("pass", (c) => this.pass(c.sessionId));
 
     this.onMessage("buyItem", (c, m: { itemId: string; cardIndex?: number }) => {
       const p = this.players.get(c.sessionId);
@@ -162,6 +163,15 @@ export class MatchRoom extends Room {
       } else p.items[id] = (p.items[id] ?? 0) + 1;
       p.purse -= ITEMS[id].price;
       p.bought[id] = (p.bought[id] ?? 0) + 1;
+      this.sync();
+    });
+
+    this.onMessage("sellItem", (c, m: { itemId: string }) => {
+      const p = this.players.get(c.sessionId), id = m?.itemId as ItemId;
+      if (this.phase !== "shop" || !p || p.shopDone || !ITEMS[id] || !p.items[id]) return this.err(c, "Nothing to sell");
+      p.items[id]!--;
+      p.bought[id] = Math.max(0, (p.bought[id] ?? 1) - 1);
+      p.purse += sellPrice(ITEMS[id].price);
       this.sync();
     });
 
@@ -288,7 +298,7 @@ export class MatchRoom extends Room {
     this.poolIdx++;
     this.lotNo++;
     const now = Date.now();
-    this.lot = { card, price, currentBid: null, leaderId: null, endsAt: now + FAST_SKIP_MS };
+    this.lot = { passed: new Set(), card, price, currentBid: null, leaderId: null, endsAt: now + FAST_SKIP_MS };
     const target = Math.max(4, Math.min(6, Math.floor(this.pool.length / this.players.size)));
     for (const b of this.players.values()) {
       if (!b.bot) continue;
@@ -308,6 +318,7 @@ export class MatchRoom extends Room {
     if (this.pausedAt) return this.err(c, "Auction is paused");
     const now = Date.now();
     if (now > lot.endsAt) return this.err(c, "Too late");
+    if (lot.passed.has(id)) return this.err(c, "You passed on this card");
     p.bidTimes = p.bidTimes.filter((t) => now - t < 1000);
     if (p.bidTimes.length >= 5) return this.err(c, "Slow down");
     p.bidTimes.push(now);
@@ -317,17 +328,42 @@ export class MatchRoom extends Room {
     lot.leaderId = p.id;
     lot.endsAt = now + this.settings.bidSeconds * 1000;
     for (const b of this.players.values()) if (b.bot) b.botNextAt = now + 1000 + this.rng() * 3500;
+    this.checkAllPassed();
     this.sync();
+  }
+
+  /** Sit out the rest of this card. Once nobody else can or will bid, the card closes right away. */
+  pass(id: string) {
+    const lot = this.lot;
+    if (this.phase !== "auction" || !lot || lot.soldAt || this.pausedAt || lot.leaderId === id || !this.players.has(id)) return;
+    lot.passed.add(id);
+    this.checkAllPassed();
+    this.sync();
+  }
+
+  checkAllPassed() {
+    const lot = this.lot;
+    if (!lot || lot.soldAt) return;
+    const reserve = this.cheapestRemaining(), next = minBid(lot.price, lot.currentBid);
+    const stillIn = [...this.players.values()].filter((p) => p.id !== lot.leaderId && p.connected && !lot.passed.has(p.id)
+      && !validateBid({ id: p.id, purse: p.purse, squadSize: p.squad.length }, next, lot.price, lot.currentBid, lot.leaderId, this.settings, reserve));
+    if (!stillIn.length && (lot.passed.size || lot.leaderId)) this.closeLot();
   }
 
   botBid(now: number) {
     const lot = this.lot;
     if (!lot || lot.soldAt) return;
     for (const b of this.players.values()) {
-      if (!b.bot || lot.leaderId === b.id || now < b.botNextAt) continue;
+      if (!b.bot || lot.leaderId === b.id || lot.passed.has(b.id) || now < b.botNextAt) continue;
       const next = minBid(lot.price, lot.currentBid);
       b.botNextAt = now + 1000 + this.rng() * 2500;
-      if (next <= b.botValue && (b.squad.length < MIN_SQUAD || this.rng() < 0.9)) { this.bid(b.id, next); return; }
+      if (next <= b.botValue && (b.squad.length < MIN_SQUAD || this.rng() < 0.9)) {
+        // Jump bids like a real auction: 1-4 steps at once, never above what it thinks the card is worth
+        let amt = next;
+        for (let k = Math.floor(this.rng() * 4); k > 0 && amt + increment(amt) <= b.botValue; k--) amt += increment(amt);
+        this.bid(b.id, amt); return;
+      }
+      if (next > b.botValue) { this.pass(b.id); return; }
     }
   }
 
@@ -338,7 +374,7 @@ export class MatchRoom extends Room {
     if (w) {
       w.purse -= lot.currentBid!;
       w.squad.push(lot.card);
-      lot.result = `${w.name} bought ${lot.card.name} for ${lot.currentBid} Cr`;
+      lot.result = `${w.name} bought ${lot.card.name} for ${fmtBerries(lot.currentBid!)} Berries`;
     } else {
       if (!this.unsoldRound) this.unsold.push(lot.card);
       lot.result = `${lot.card.name} unsold`;
@@ -473,6 +509,12 @@ export class MatchRoom extends Room {
     this.records.push({
       a: st.sides[0].id, b: st.sides[1].id, winner: st.winner!,
       dmg: Object.fromEntries(st.sides.map((s) => [s.id, s.cards.reduce((a, c) => a + c.dealt, 0)])),
+      // Payout = trainer base x opponent's highest level + a bonus per knockout (economy.ts)
+      prize: Object.fromEntries(st.sides.map((s) => {
+        const foe = st.sides.find((x) => x !== s)!;
+        const res = st.winner === "draw" ? "draw" : st.winner === s.id ? "win" : "loss";
+        return [s.id, battlePrize(res, Math.max(...foe.cards.map((c) => c.level)), foe.cards.filter((c) => c.hp <= 0).length)];
+      })),
     });
     this.nextMatch();
   }
@@ -524,7 +566,7 @@ export class MatchRoom extends Room {
         auction: this.lot && {
           lotNo: this.lotNo, total: this.pool.length, unsoldRound: this.unsoldRound, card: this.lot.card, price: this.lot.price,
           currentBid: this.lot.currentBid, leaderId: this.lot.leaderId, msLeft: Math.max(0, this.lot.endsAt - (this.pausedAt || now)), paused: !!this.pausedAt,
-          minBid: minBid(this.lot.price, this.lot.currentBid), result: this.lot.result ?? null,
+          passed: [...this.lot.passed], minBid: minBid(this.lot.price, this.lot.currentBid), result: this.lot.result ?? null,
         },
         shopMsLeft: Math.max(0, this.shopEndsAt - now),
         battle: this.battle && {
